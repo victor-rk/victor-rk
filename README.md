@@ -12,7 +12,7 @@
 
 ## Sobre
 
-Estudante de Análise e Desenvolvimento de Sistemas na FATEC Mogi das Cruzes, desenvolvendo projetos próprios em Python e Java para consolidar lógica de programação, tratamento de exceções e boas práticas de separação entre lógica e interface.
+Olá! Meu nome é Victor, sou estudante de Análise e Desenvolvimento de Sistemas na FATEC Mogi das Cruzes, desenvolvendo projetos próprios em Python e Java para consolidar lógica de programação e boas práticas de separação entre lógica e interface.
 
 Tenho interesse em aprofundar conhecimentos em back-end, banco de dados e segurança da informação, áreas que pretendo explorar ao longo da formação e da carreira.
 

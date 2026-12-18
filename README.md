@@ -101,16 +101,7 @@ Simulador de Bola 8 Mágica com animação de carregamento no terminal e valida�
 
 <br/>
 
-## Formação
-
-**Análise e Desenvolvimento de Sistemas** — FATEC Mogi das Cruzes
-Previsão de conclusão: dezembro de 2028
-
-<br/>
-
 <div align="center">
-
-Aberto a oportunidades de estágio e vaga júnior em desenvolvimento.
 [LinkedIn](https://www.linkedin.com/in/victor-rk/) · [E-mail](mailto:victormkoti@gmail.com)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:2d333b&height=100&section=footer" alt="" />

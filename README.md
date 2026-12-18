@@ -79,7 +79,7 @@ Simulador de Bola 8 Mágica com animação de carregamento no terminal e valida�
 
 <br/>
 
-## Estatísticas e conquistas
+## Estatísticas
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=victor-rk&show_icons=true&theme=transparent&hide_border=true&count_private=true&hide_rank=true" alt="Estatísticas do GitHub de Victor Riki" />
@@ -93,7 +93,7 @@ Simulador de Bola 8 Mágica com animação de carregamento no terminal e valida�
 
 <br/>
 
-## Grade de contribuições
+## Contribuições
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/victor-rk/victor-rk/output/github-snake.svg" alt="Animação da grade de contribuições de Victor Riki" />

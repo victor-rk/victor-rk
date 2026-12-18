@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1e2327,100:2d333b&height=150&section=header&text=Victor%20Riki&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Estudante%20de%20ADS%20%7C%20Python%20%26%20Java&descAlignY=62&descSize=17&descColor=c9d1d9" alt="Victor Riki" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:2d333b&height=160&section=header&text=Victor%20Riki&fontSize=42&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Estudante%20de%20ADS%20%7C%20Python%20e%20Java&descAlignY=58&descSize=17&descColor=c9d1d9" alt="Victor Riki" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-rk/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:victormkoti@gmail.com)
@@ -12,7 +12,7 @@
 
 ## Sobre
 
-Estudante de Análise e Desenvolvimento de Sistemas na FATEC Mogi das Cruzes, com experiência prática em suporte técnico e infraestrutura de TI como estagiário na SEDUC. Venho desenvolvendo projetos próprios em Python e Java para consolidar lógica de programação, tratamento de exceções e boas práticas de separação entre lógica e interface.
+Estudante de Análise e Desenvolvimento de Sistemas na FATEC Mogi das Cruzes, desenvolvendo projetos próprios em Python e Java para consolidar lógica de programação, tratamento de exceções e boas práticas de separação entre lógica e interface.
 
 Tenho interesse em aprofundar conhecimentos em back-end, banco de dados e segurança da informação, áreas que pretendo explorar ao longo da formação e da carreira.
 
@@ -79,11 +79,24 @@ Simulador de Bola 8 Mágica com animação de carregamento no terminal e valida�
 
 <br/>
 
-## Estatísticas do GitHub
+## Estatísticas e conquistas
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=victor-rk&show_icons=true&theme=transparent&hide_border=true&count_private=true&hide_rank=true" alt="Estatísticas do GitHub de Victor Riki" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victor-rk&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais usadas" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=victor-rk&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=12&margin-h=12" alt="Troféus do GitHub de Victor Riki" />
+
+</div>
+
+<br/>
+
+## Grade de contribuições
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/victor-rk/victor-rk/output/github-snake.svg" alt="Animação da grade de contribuições de Victor Riki" />
 </div>
 
 <br/>
@@ -97,9 +110,9 @@ Previsão de conclusão: dezembro de 2028
 
 <div align="center">
 
-Aberto a oportunidades de estágio e vaga júnior em desenvolvimento ou suporte técnico.
+Aberto a oportunidades de estágio e vaga júnior em desenvolvimento.
 [LinkedIn](https://www.linkedin.com/in/victor-rk/) · [E-mail](mailto:victormkoti@gmail.com)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1e2327,100:2d333b&height=70&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:2d333b&height=100&section=footer" alt="" />
 
 </div>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:2d333b&height=160&section=header&text=Victor%20Riki&fontSize=42&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Estudante%20de%20ADS%20%7C%20Python%20e%20Java&descAlignY=58&descSize=17&descColor=c9d1d9" alt="Victor Riki" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:2d333b&height=210&section=header&text=Victor%20Riki&fontSize=44&fontColor=ffffff&fontAlignY=32&animation=fadeIn&desc=Estudante%20de%20ADS%20%7C%20Python%20e%20Java&descAlignY=50&descSize=17&descColor=c9d1d9" alt="Victor Riki" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-rk/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:victormkoti@gmail.com)
@@ -12,9 +12,17 @@
 
 ## Sobre
 
-Olá! Meu nome é Victor, sou estudante de Análise e Desenvolvimento de Sistemas na FATEC Mogi das Cruzes, desenvolvendo projetos próprios em Python e Java para consolidar lógica de programação e boas práticas de separação entre lógica e interface.
+Olá! Meu nome é Victor, sou estudante de Análise e Desenvolvimento de Sistemas na FATEC Mogi das Cruzes, desenvolvo projetos próprios em Python e Java para consolidar lógica de programação, tratamento de exceções e boas práticas de separação entre lógica e interface.
 
 Tenho interesse em aprofundar conhecimentos em back-end, banco de dados e segurança da informação, áreas que pretendo explorar ao longo da formação e da carreira.
+
+<br/>
+
+## Em foco
+
+- Estruturas de dados e boas práticas de orientação a objetos, aplicadas nos projetos abaixo
+- Modelagem e consultas em banco de dados relacional (PostgreSQL)
+- Fundamentos de segurança da informação, como base para back-end mais robusto
 
 <br/>
 
@@ -79,7 +87,7 @@ Simulador de Bola 8 Mágica com animação de carregamento no terminal e valida�
 
 <br/>
 
-## Estatísticas
+## Estatísticas e conquistas
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=victor-rk&show_icons=true&theme=transparent&hide_border=true&count_private=true&hide_rank=true" alt="Estatísticas do GitHub de Victor Riki" />
@@ -87,23 +95,18 @@ Simulador de Bola 8 Mágica com animação de carregamento no terminal e valida�
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=victor-rk&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=12&margin-h=12" alt="Troféus do GitHub de Victor Riki" />
-
 </div>
 
-<br/>
-
-## Contribuições
+## Grade de contribuições
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/victor-rk/victor-rk/output/github-snake.svg" alt="Animação da grade de contribuições de Victor Riki" />
+<img src="https://raw.githubusercontent.com/victor-rk/victor-rk/output/github-snake-dark.svg" alt="Animação da grade de contribuições de Victor Riki" />
 </div>
 
 <br/>
 
 <div align="center">
-[LinkedIn](https://www.linkedin.com/in/victor-rk/) · [E-mail](mailto:victormkoti@gmail.com)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:2d333b&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:2d333b&height=130&section=footer" alt="" />
 
 </div>

@@ -3,7 +3,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:2d333b&height=210&section=header&text=Victor%20Riki&fontSize=44&fontColor=ffffff&fontAlignY=32&animation=fadeIn&desc=Estudante%20de%20ADS%20%7C%20Python%20e%20Java&descAlignY=50&descSize=17&descColor=c9d1d9" alt="Victor Riki" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-rk/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:victormkoti@gmail.com)
 [![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/victor-rk)
 
 </div>
